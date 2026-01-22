@@ -1,0 +1,13 @@
+apiVersion: policy.open-cluster-management.io/v1
+kind: PlacementBinding
+metadata:
+  name: test-namespace-binding
+  namespace: open-cluster-management
+placementRef:
+  name: test-namespace-placement
+  kind: Placement
+  apiGroup: cluster.open-cluster-management.io
+subjects:
+  - name: test-namespace-policy
+    kind: Policy
+    apiGroup: policy.open-cluster-management.io
